@@ -9,8 +9,7 @@ jobs:
   say-ok:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        run: actions/checkout@v4
+      
 
       - name: Say OK on terminal
         run: |
